@@ -94,7 +94,6 @@ LocalDate firstDate;
 LocalDate lastDate;
 LocalDate hoveredDate = null;
 
-
 void setup() {
   size(900, 980);
   noLoop();
